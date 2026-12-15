@@ -15,7 +15,6 @@ print(result)
 3. CONSTANTS > true, false, none
 '''
 
-# pythonda ichki qurilgan toollarni ko'ramiz.
+# # pythonda ichki qurilgan toollarni ko'ramiz.
 
 print(dir(__builtins__))
-ad

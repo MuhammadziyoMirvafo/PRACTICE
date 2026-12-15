@@ -21,7 +21,7 @@ git pull origin master
 
 ## Python foundation:
 
--Primitive Variables
+- Primitive Variables
 - Function
 - Object
 - Class
