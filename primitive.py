@@ -15,3 +15,21 @@ print(f"the count: {count} and type: {count_type}")
 result1 = count.bit_count()  # method
 result2 = count.numerator    # state
 print(result1, result2)
+
+
+print("========== string ============")
+
+course = "AI Python fullstack"
+result = type(course)
+print(f"type of course: {result}")
+
+# title methodni vazifasi tanlangan qaotrni har bir so'zini birinchi harfi katta qolganini kichik harfda olib beradi.
+result = course.title()
+print(f"title's result: {result}")
+
+result = course.upper()             # barcha harflar katta
+print(f"upper's result: {result}")
+
+result = course.replace("fullstack", "masterclass")
+print(f"replace's result: {result}")
+print(course)
