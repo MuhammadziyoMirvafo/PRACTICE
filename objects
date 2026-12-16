@@ -1,0 +1,32 @@
+'''
+OBJECTS
+
+1. what is object
+2. iterable objects and Range
+3. Dictionary
+4. Error handling system
+
+
+Paradigm > OOP and Functional programming
+OOP > 4 concepts > Abstraction, encapsulation, inheritance, polimorphism
+'''
+import array  # module / package
+import math
+
+# import qilishning yana bir usuli bor.
+# math ning faqat shu methodlarini chaqirib beradi.
+from math import ceil, asin
+
+print("=== what is object ===")
+
+print("Hello Adam!")
+print(type(100))
+print(type(True))
+print(type(array))
+print(type(math))
+
+result1 = math.ceil(97.8)     # ceil method vazifasi yuqoriga qarab yahlitlash
+print("result:", result1)
+
+result2 = math.ceil(97.3)
+print("result:", result2)
