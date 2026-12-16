@@ -53,4 +53,18 @@ result4 = give_greet(name="John")
 print(result4)
 
 
-print("==== keyword & default argument ====")
+print("==== scope ====")
+
+b = 50
+
+# def calculate(a, b):
+
+
+# parametr va argumentda b qiytmat yo'q bo'lsa tashqaridan oladi.
+def calculate(a):
+    c = a + b
+    print(f"value of c: {c}")
+
+
+# agarda parametrda qiymat bermasdan argumentda qiymat kiritsa crash beradi.
+calculate(3)
