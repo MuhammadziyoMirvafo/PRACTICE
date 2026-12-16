@@ -33,3 +33,24 @@ print(result)                   # bu void function. terminal > "none" chiqaradi
 
 result2 = greeting("Adam")
 print(result2)
+
+
+print("==== keyword & default argument ====")
+
+
+# shu yerda age ga default argument kiritib qo'ydik. callda age bermasa shu age chiqadi.
+def give_greet(name, age=30):
+    print("give_greet ishladi")
+    return f"Hi {name}, your age is {age}"
+
+
+# oxirgi argumentdan boshlab keyword argument qo'shish kerak. buni qo'yishdan maqsad tanishga oson bo'lishi uchun.
+result3 = give_greet(name="Adam", age=25)
+print(result3)
+
+# bunda age argument yo'q, lekin terminalda 30 yosh deb chiqaradi.
+result4 = give_greet(name="John")
+print(result4)
+
+
+print("==== keyword & default argument ====")
