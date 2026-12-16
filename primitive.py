@@ -38,23 +38,23 @@
 # print("========== boolean ============")
 # # functions > type() input() bool() int() str()
 
-# y = input("give your value for y: ")     # y ga value terminalda qo'shiladi
-# print("result of y:", y)
+y = input("give your value for y: ")     # y ga value terminalda qo'shiladi
+print("result of y:", y)
 
-# result = y.isnumeric()
-# # value terminalda veriladi va "true" yoki "false" natija ham terminalda chiqadi / raqam kiritilmasa false.
-# print(f"the input value is numeric: {result}")
+result = y.isnumeric()
+# value terminalda beriladi va "true" yoki "false" natija ham terminalda chiqadi / raqam kiritilmasa false.
+print(f"the input value is numeric: {result}")
 
 # TRUTHY VS FALSY value
 # TRUTHY > truthy: True, 100, -20, "olma"
 # FALSY > falsy:   False, 0, "", None
 
-test_falsy = ""
-print("the FALSY:", bool(test_falsy))
+# test_falsy = ""
+# print("the FALSY:", bool(test_falsy))
 
-# or deb boshqa qiymatlar qo'shilishi mumkin va bitta truthy bo'lsa ham true chiqadi.
-test_falsy = "9"
-print("the FALSY:", bool(test_falsy))
+# # or deb boshqa qiymatlar qo'shilishi mumkin va bitta truthy bo'lsa ham true chiqadi.
+# test_falsy = "9"
+# print("the FALSY:", bool(test_falsy))
 
-test_truthy = "olma"
-print("the TRUTHY:", bool(test_truthy))
+# test_truthy = "olma"
+# print("the TRUTHY:", bool(test_truthy))
