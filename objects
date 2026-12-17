@@ -30,3 +30,20 @@ print("result:", result1)
 
 result2 = math.ceil(97.3)
 print("result:", result2)
+
+
+print("=== Error handling system ===")
+
+car_dict = dict(name="Toyota", year="2025", gasoline=True)
+
+try:
+    print("o'tdi")
+    result = car_dict["origin"]
+    print("result:", result)
+
+except KeyError as err:
+    print("there is no origin:", err)
+
+
+# result = car_dict["origin"]                 # "origin" yo'qligi uchun terminalda error beradi.
+# print("result:", result)
