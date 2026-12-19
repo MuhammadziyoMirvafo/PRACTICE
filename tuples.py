@@ -30,6 +30,40 @@ animals = ("dog", "cat", "lion", "snake")
 tuple_obj = ("helo", 100, True, None)
 
 print("tuple animals:", animals[1])
-animals[1] = "eagle"
+# animals[1] = "eagle"
 # TypeError: 'tuple' object does not support item assignment
 print("tuple animals:", animals[1])
+
+print(" ==== (2) Unpacking arguments ===== ")
+# try avoid these
+people = "Andrew", "John"
+animals = "dog",
+# ///////////////////// quyida tuple amallar ////////////////////////////
+
+# groups = ["MIT", "FLEX", "A11", "Team B"]
+# (a, b, c, d) = groups
+# print(f"a: {a} and d: {d}")         # xarflarga guruh nomlari ko'chdi
+
+groups = ["MIT", "FLEX", "A11", "Team B", "FLY"]
+# *c manosi > a va b dan keyin keladigan barcha qiymatlar c ga jamlanadi.
+(a, b, *c) = groups
+print(f"a: {a} and d: {c}")    # natija: a: MIT and d: ['A11', 'Team B', 'FLY']
+
+
+# *args > tuple       // biz nechta argument borligi bilmagan xollarda parametrga *args bergan xolda tuple qilishimiz mumkin.
+# bu iterate qiladi va barcha argumentlar hisoblanguncha ishlaydi
+def calculate(*args):
+    print("*args >", args)
+    total = 1
+    for x in args:
+        total *= x
+    print(f"the total value: {total}")
+    return total
+
+
+# CALL
+calculate(1, 3, 2, 5)
+print(" ----- ")
+calculate(0, 2, 300)
+print(" ----- ")
+calculate(5, 7)
