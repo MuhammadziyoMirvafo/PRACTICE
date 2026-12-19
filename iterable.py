@@ -1,6 +1,6 @@
 # print("=== Iterable objects and Range ===")
 
-# # iterable objects  > string, dict, tuple, list, map, filter, range
+# # iterable objects  > string, dict, tuple, list, map, filter, range .....
 
 # text = "MIT"
 # for letter in text:
