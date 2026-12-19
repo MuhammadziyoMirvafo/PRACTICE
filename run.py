@@ -20,6 +20,8 @@
 # print(dir(__builtins__))
 
 
+# O'YIN
+
 import random
 
 number = random.randint(1, 100)
