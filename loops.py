@@ -73,3 +73,4 @@ while True:           # js, C tillarda (do whle)
     else:
         print(f"Topdingiz! Son {number} edi. Urinishlar soni: {attempt}")
         break
+# break bo'lishi shart. aks xolda sintax to'xtamaydi
