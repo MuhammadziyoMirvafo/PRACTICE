@@ -43,7 +43,7 @@ print("c is d", c is d)  # is only reference
 print("c is e", c is e)
 
 
-print(" ===== conditions ===== ")
+print(" ===== conditions ===== ")     # conditions truthy falsy bilan ishlaydi
 
 x = 15
 

@@ -28,4 +28,9 @@ git pull origin master
 - Class deep dive
 - Operation & Conditions
 - Loops
+- tuple
+- List
+- Array
+- Comprehension
+- Debugging
 ......
