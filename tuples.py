@@ -92,3 +92,14 @@ def greeting(*args, ** kwargs):
 
 # CALL
 greeting("hi", True, 10, name="John", age=22)
+
+
+print(" ==== ZIP  ===== ")
+# zip() ikki to'plamni bir xil o'rindagi elementlari bo'yicha juftlab bog'laydi va qisqasi tugagan joyda to'xtaydi.
+tuple1 = (1, 2, 3, 4)
+tuple2 = ('a', 'b', 'c')
+
+zipped = zip(tuple1, tuple2)
+print("zipped:", zipped)   # bunday xolada zipni ichidagi malumot chiqmaydi
+result = list(zipped)      # zip ni list orqali ochamiz
+print(f"the result: {result}")
