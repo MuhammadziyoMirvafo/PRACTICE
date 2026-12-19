@@ -34,7 +34,7 @@ print("tuple animals:", animals[1])
 # TypeError: 'tuple' object does not support item assignment
 print("tuple animals:", animals[1])
 
-print(" ==== (2) Unpacking arguments ===== ")
+print(" ==== argumentlarni yoyish ===== ")
 # try avoid these
 people = "Andrew", "John"
 animals = "dog",
@@ -67,3 +67,28 @@ print(" ----- ")
 calculate(0, 2, 300)
 print(" ----- ")
 calculate(5, 7)
+
+
+print(" ---=========-- ")
+# ** kwargs > dictionary     / berilayotgan argumentlar miqdori noaniq bo'lganda shu mantiqlardan foydalanamiz
+
+
+def introduce(** kwargs):     # kwargs > key word arguments / ya'ni argumentda keylar bilan kelgan
+    print(f"the type(**kwargs) value: {type(kwargs)}")
+    print(f"Hi, I am {kwargs["name"]} and I am {kwargs["age"]} years old!")
+
+
+# CALL
+introduce(name="Justin", age=28)
+introduce(name="Olma", age=20012)
+
+print(" ---=========-- ")
+
+
+def greeting(*args, ** kwargs):
+    print("*args >", args)
+    print(" ** kwargs >", kwargs)
+
+
+# CALL
+greeting("hi", True, 10, name="John", age=22)
